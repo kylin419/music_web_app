@@ -1,4 +1,4 @@
-# Concert Project
+# Music Web App
 
 An end-to-end web application featuring a modern, glassmorphism-inspired UI for discovering and exploring music, powered by a robust ASP.NET Core backend.
 
